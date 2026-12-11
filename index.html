@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#123c32">
+    <meta name="description" content="Explorá el catálogo de soluciones digitales de IECO-software. Tecnología pensada para distintas industrias y desafíos.">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="IECO Catalog — Soluciones digitales">
+    <meta property="og:description" content="Un catálogo de soluciones digitales de IECO-software para distintas industrias y desafíos.">
+    <title>IECO Catalog — Soluciones digitales</title>
+    <link rel="icon" type="image/svg+xml" href="assets/icons/ieco-mark.svg">
+    <link rel="stylesheet" href="css/styles.css">
+    <script type="module" src="js/main.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="#inicio" aria-label="IECO Catalog, inicio">
+          <img src="assets/icons/ieco-mark.svg" width="38" height="38" alt="">
+          <span class="brand-copy">
+            <span class="brand-name">IECO<span class="brand-dot">.</span></span>
+            <span class="brand-label">SOFTWARE CATALOG</span>
+          </span>
+        </a>
+
+        <nav class="main-nav" aria-label="Navegación principal">
+          <a href="#catalogo">Catálogo</a>
+          <a href="#nosotros">Quiénes somos</a>
+        </nav>
+
+        <a class="header-contact" href="#catalogo">
+          <span>Explorar catálogo</span>
+          <svg aria-hidden="true" viewBox="0 0 20 20" fill="none">
+            <path d="M4.25 10h11.5m-5-5 5 5-5 5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </a>
+      </div>
+    </header>
+
+    <main id="contenido">
+      <div id="catalog-view">
+        <section class="hero" id="inicio" aria-labelledby="hero-title">
+          <div class="container hero-layout">
+            <div class="hero-copy">
+              <p class="eyebrow"><span class="eyebrow-line"></span> TECNOLOGÍA CON PROPÓSITO</p>
+              <h1 id="hero-title">Ideas que avanzan.<br><span>Soluciones que transforman.</span></h1>
+              <p class="hero-description">Herramientas digitales diseñadas para resolver desafíos reales en distintos sectores. Conocé lo que estamos construyendo.</p>
+              <a class="button button-lime" href="#catalogo">
+                Explorar soluciones
+                <svg aria-hidden="true" viewBox="0 0 20 20" fill="none">
+                  <path d="M4.25 10h11.5m-5-5 5 5-5 5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </a>
+              <p class="hero-note"><span class="status-pulse"></span> Un ecosistema en constante evolución</p>
+            </div>
+
+            <div class="hero-art" aria-hidden="true">
+              <div class="art-orbit orbit-outer"></div>
+              <div class="art-orbit orbit-inner"></div>
+              <div class="art-core">
+                <img src="assets/icons/ieco-mark.svg" width="76" height="76" alt="">
+              </div>
+              <span class="art-node node-top"></span>
+              <span class="art-node node-right"></span>
+              <span class="art-node node-bottom"></span>
+              <span class="art-label label-one">IDEAS</span>
+              <span class="art-label label-two">IMPACTO</span>
+              <span class="art-label label-three">TECNOLOGÍA</span>
+              <span class="art-coordinate">IECO / SOFTWARE CATALOG</span>
+            </div>
+          </div>
+          <div class="hero-bottom container">
+            <span>01 — 04</span>
+            <span class="hero-bottom-rule"></span>
+            <span>Diseñado para lo que sigue</span>
+          </div>
+        </section>
+
+        <section class="catalog-section section-pad" id="catalogo" aria-labelledby="catalog-title">
+          <div class="container">
+            <div class="section-heading">
+              <div>
+                <p class="eyebrow eyebrow-dark"><span class="eyebrow-line"></span> NUESTRO CATÁLOGO</p>
+                <h2 id="catalog-title">Soluciones para <span>cada desafío.</span></h2>
+                <p class="section-intro">Explorá nuestras áreas de trabajo y encontrá la solución adecuada para vos.</p>
+              </div>
+              <p class="catalog-count" id="result-count" aria-live="polite"></p>
+            </div>
+
+            <div class="catalog-controls">
+              <div class="category-filters" id="category-filters" role="group" aria-label="Filtrar por categoría"></div>
+              <label class="search-field">
+                <svg aria-hidden="true" viewBox="0 0 20 20" fill="none">
+                  <circle cx="8.75" cy="8.75" r="5.75" stroke="currentColor" stroke-width="1.5"/>
+                  <path d="m13 13 4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                </svg>
+                <span class="visually-hidden">Buscar productos</span>
+                <input id="product-search" type="search" placeholder="Buscar soluciones..." autocomplete="off">
+                <kbd>/</kbd>
+              </label>
+            </div>
+
+            <div class="product-grid" id="product-grid" aria-live="polite"></div>
+            <div class="empty-state" id="empty-state" hidden>
+              <div class="empty-icon" aria-hidden="true">
+                <svg viewBox="0 0 48 48" fill="none">
+                  <path d="M9 15.5 24 7l15 8.5v17L24 41 9 32.5v-17Z" stroke="currentColor" stroke-width="1.5"/>
+                  <path d="m9.5 15.8 14.5 8.4 14.5-8.4M24 24.5V40M17 11l15 8.7" stroke="currentColor" stroke-width="1.5"/>
+                  <circle cx="35.5" cy="34.5" r="7.5" fill="#f8f7f2" stroke="currentColor" stroke-width="1.5"/>
+                  <path d="m33 34.5 1.7 1.7 3.3-3.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </div>
+              <p class="empty-kicker" id="empty-kicker">PRÓXIMAMENTE</p>
+              <h3 id="empty-title">Estamos preparando algo nuevo.</h3>
+              <p id="empty-description">Estamos trabajando en soluciones digitales para compartir muy pronto. Volvé a visitarnos.</p>
+              <p class="empty-followup">Las nuevas soluciones se publicarán en este espacio.</p>
+            </div>
+          </div>
+        </section>
+
+        <section class="about-section" id="nosotros" aria-labelledby="about-title">
+          <div class="container about-layout">
+            <div class="about-index"><span>IECO</span> / CATALOG</div>
+            <div class="about-copy">
+              <p class="eyebrow"><span class="eyebrow-line"></span> QUIÉNES SOMOS</p>
+              <h2 id="about-title">Construimos tecnología<br>con <span>sentido.</span></h2>
+            </div>
+            <p class="about-description">En IECO-software creamos herramientas digitales pensadas para acompañar a personas, equipos y organizaciones. Este catálogo reúne soluciones para distintos ámbitos y necesidades.</p>
+            <div class="about-signature">
+              <img src="assets/icons/ieco-mark.svg" width="34" height="34" alt="">
+              <span>Innovación que conecta.</span>
+            </div>
+          </div>
+        </section>
+      </div>
+
+      <section class="detail-section" id="detail-view" aria-labelledby="detail-title" hidden>
+        <div class="container">
+          <a class="back-link" href="#catalogo">
+            <svg aria-hidden="true" viewBox="0 0 20 20" fill="none"><path d="M15.75 10H4.25m5 5-5-5 5-5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            Volver al catálogo
+          </a>
+          <div id="product-detail"></div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-main">
+        <a class="brand brand-footer" href="#inicio" aria-label="IECO Catalog, inicio">
+          <img src="assets/icons/ieco-mark.svg" width="38" height="38" alt="">
+          <span class="brand-copy">
+            <span class="brand-name">IECO<span class="brand-dot">.</span></span>
+            <span class="brand-label">SOFTWARE CATALOG</span>
+          </span>
+        </a>
+        <p>Soluciones digitales<br>para un mundo en movimiento.</p>
+        <span class="footer-email">Catálogo de soluciones digitales <span aria-hidden="true">↗</span></span>
+      </div>
+      <div class="container footer-legal">
+        <span>© <span id="current-year"></span> IECO-software. Todos los derechos reservados.</span>
+        <span>Hecho con intención. <span class="footer-heart" aria-hidden="true">◆</span></span>
+      </div>
+    </footer>
+  </body>
+</html>
